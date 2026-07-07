@@ -1,0 +1,9 @@
+[project]
+name = "homebridge-api-proxy"
+version = "0.1.0"
+description = "Simple proxy that allows for querying the Homebridge Swagger API without making separate authentication requests."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.3",
+]

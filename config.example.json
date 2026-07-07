@@ -1,0 +1,6 @@
+{
+    "username": "my-homebridge-username",
+    "password": "my-homebridge-password",
+    "apiKey": "generated-jwt",
+    "homebridgeUrl": "http://homebridge.home.internal:8581"
+}
